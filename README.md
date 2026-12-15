@@ -75,3 +75,4 @@ Yes. Recording output can be assigned its own audio bus in the Mixer panel, so t
 Ecamm and Ecamm Live are trademarks of Ecamm Network, LLC. Screen capture, NDI output, and hardware encoding behavior depend on Windows Display settings and installed graphics drivers. Destination platforms and Stream Deck are trademarks of their respective owners.
 
 <!-- m:c118ae972c -->
+
